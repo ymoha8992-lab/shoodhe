@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+    <title>Student Objects</title>
+</head>
+<body>
+
+<h2>Student Information</h2>
+<p id="output"></p>
+
+<script>
+    // Creating student objects using object literals
+    const student1 = {
+        name: "cabdi",
+        age: 20,
+        city: "Mogadishu"
+    };
+
+    const student2 = {
+        name: "hoodo",
+        age: 22,
+        city: "Hargeisa"
+    };
+
+    const student3 = {
+        name: "Hassan",
+        age: 21,
+        city: "Kismayo"
+    };
+
+    // Displaying student information
+    const output = document.getElementById("output");
+
+    output.innerHTML = `
+        <strong>Student 1:</strong><br>
+        Name: ${student1.name}<br>
+        Age: ${student1.age}<br>
+        City: ${student1.city}<br><br>
+
+        <strong>Student 2:</strong><br>
+        Name: ${student2.name}<br>
+        Age: ${student2.age}<br>
+        City: ${student2.city}<br><br>
+
+        <strong>Student 3:</strong><br>
+        Name: ${student3.name}<br>
+        Age: ${student3.age}<br>
+        City: ${student3.city}
+    `;
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employees & Cars</title>
+</head>
+<body>
+
+<h2>Employee Information</h2>
+<div id="employees"></div>
+
+<h2>Car Information</h2>
+<div id="cars"></div>
+
+<script>
+    // ===== Constructor Function: Employee =====
+    function Employee(id, name, position, salary) {
+        this.id = id;
+        this.name = name;
+        this.position = position;
+        this.salary = salary;
+    }
+
+    // Employee objects
+    const emp1 = new Employee(1, "Ahmed", "Manager", 1200);
+    const emp2 = new Employee(2, "Fatima", "Accountant", 900);
+    const emp3 = new Employee(3, "Hassan", "Developer", 1500);
+
+    document.getElementById("employees").innerHTML = `
+        ID: ${emp1.id}, Name: ${emp1.name}, Position: ${emp1.position}, Salary: ${emp1.salary}<br>
+        ID: ${emp2.id}, Name: ${emp2.name}, Position: ${emp2.position}, Salary: ${emp2.salary}<br>
+        ID: ${emp3.id}, Name: ${emp3.name}, Position: ${emp3.position}, Salary: ${emp3.salary}
+    `;
+
+    // ===== Class Syntax: Car =====
+    class Car {
+        constructor(brand, model, year) {
+            this.brand = brand;
+            this.model = model;
+            this.year = year;
+        }
+    }
+
+    // Car objects
+    const car1 = new Car("Toyota", "Corolla", 2020);
+    const car2 = new Car("Honda", "Civic", 2019);
+    const car3 = new Car("Ford", "Mustang", 2022);
+
+    document.getElementById("cars").innerHTML = `
+        Brand: ${car1.brand}, Model: ${car1.model}, Year: ${car1.year}<br>
+        Brand: ${car2.brand}, Model: ${car2.model}, Year: ${car2.year}<br>
+        Brand: ${car3.brand}, Model: ${car3.model}, Year: ${car3.year}
+    `;
+</script>
+
+</body>
+</html>
